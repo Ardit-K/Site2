@@ -1,0 +1,146 @@
+.company {
+  padding: 8rem 2rem;
+  background: var(--white);
+}
+
+.company__container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.company__header {
+  text-align: center;
+  margin-bottom: 5rem;
+}
+
+.company__label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 4px;
+  color: var(--mid-gray);
+  margin-bottom: 1rem;
+}
+
+.company__title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  color: var(--black);
+  margin-bottom: 1.5rem;
+}
+
+.company__description {
+  max-width: 650px;
+  margin: 0 auto;
+  color: var(--mid-gray);
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.company__values {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+  margin-bottom: 6rem;
+  padding: 3rem 0;
+  border-top: 1px solid var(--light-gray);
+  border-bottom: 1px solid var(--light-gray);
+}
+
+.company__value-number {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--light-gray);
+  margin-bottom: 1rem;
+  letter-spacing: 2px;
+}
+
+.company__value h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 0.75rem;
+}
+
+.company__value p {
+  color: var(--mid-gray);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* ── Services Section (black theme) ── */
+
+.services {
+  padding: 8rem 2rem;
+  background: var(--black);
+}
+
+.services__container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.services__title {
+  text-align: center;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 800;
+  color: var(--white);
+  margin-bottom: 3rem;
+}
+
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.services__card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 2.5rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.services__card:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.15);
+  transform: translateY(-4px);
+}
+
+.services__icon {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.services__card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 0.75rem;
+}
+
+.services__card p {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .company {
+    padding: 5rem 1.5rem;
+  }
+
+  .company__values {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .services {
+    padding: 5rem 1.5rem;
+  }
+
+  .services__grid {
+    grid-template-columns: 1fr;
+  }
+}
